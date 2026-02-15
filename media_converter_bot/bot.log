@@ -1,0 +1,289 @@
+2026-02-13 21:58:42,769 - __main__ - INFO - Bot ishga tushdi!
+2026-02-13 21:58:42,771 - aiogram.dispatcher - INFO - Start polling
+2026-02-13 21:58:47,488 - aiogram.dispatcher - INFO - Run polling for bot @FormatRobot id=8558739026 - 'Format Factory'
+2026-02-13 21:58:58,515 - aiogram.event - INFO - Update id=332073890 is handled. Duration 7126 ms by bot id=8558739026
+2026-02-13 21:59:01,400 - aiogram.event - INFO - Update id=332073891 is handled. Duration 2066 ms by bot id=8558739026
+2026-02-13 21:59:05,529 - aiogram.event - INFO - Update id=332073892 is handled. Duration 714 ms by bot id=8558739026
+2026-02-13 21:59:09,286 - aiogram.event - INFO - Update id=332073893 is handled. Duration 1436 ms by bot id=8558739026
+2026-02-13 21:59:10,300 - aiogram.event - INFO - Update id=332073894 is handled. Duration 417 ms by bot id=8558739026
+2026-02-13 21:59:13,726 - aiogram.event - INFO - Update id=332073895 is handled. Duration 1184 ms by bot id=8558739026
+2026-02-13 21:59:14,799 - aiogram.event - INFO - Update id=332073896 is handled. Duration 407 ms by bot id=8558739026
+2026-02-13 21:59:25,610 - aiogram.event - INFO - Update id=332073897 is handled. Duration 432 ms by bot id=8558739026
+2026-02-13 21:59:35,530 - aiogram.event - INFO - Update id=332073898 is handled. Duration 335 ms by bot id=8558739026
+2026-02-13 21:59:44,367 - aiogram.event - INFO - Update id=332073899 is handled. Duration 307 ms by bot id=8558739026
+2026-02-13 21:59:52,720 - aiogram.event - INFO - Update id=332073900 is handled. Duration 303 ms by bot id=8558739026
+2026-02-13 21:59:57,452 - app.services.converter - ERROR - FFmpeg exception: [WinError 2] Не удается найти указанный файл
+2026-02-13 21:59:58,494 - aiogram.event - INFO - Update id=332073901 is handled. Duration 3517 ms by bot id=8558739026
+2026-02-13 22:00:12,622 - aiogram.event - INFO - Update id=332073902 is handled. Duration 787 ms by bot id=8558739026
+2026-02-13 22:00:24,531 - app.services.converter - ERROR - FFmpeg exception: [WinError 2] Не удается найти указанный файл
+2026-02-13 22:00:24,798 - aiogram.event - INFO - Update id=332073903 is handled. Duration 4093 ms by bot id=8558739026
+2026-02-13 22:00:56,145 - aiogram.event - INFO - Update id=332073904 is handled. Duration 725 ms by bot id=8558739026
+2026-02-13 22:01:03,754 - app.services.converter - ERROR - FFmpeg exception: [WinError 2] Не удается найти указанный файл
+2026-02-13 22:01:03,989 - aiogram.event - INFO - Update id=332073905 is handled. Duration 3096 ms by bot id=8558739026
+2026-02-13 22:02:46,352 - aiogram.event - INFO - Update id=332073906 is handled. Duration 631 ms by bot id=8558739026
+2026-02-13 22:02:50,579 - aiogram.event - INFO - Update id=332073907 is handled. Duration 503 ms by bot id=8558739026
+2026-02-13 22:02:58,964 - aiogram.event - INFO - Update id=332073908 is handled. Duration 214 ms by bot id=8558739026
+2026-02-13 22:06:24,151 - __main__ - INFO - Bot ishga tushdi!
+2026-02-13 22:06:24,153 - aiogram.dispatcher - INFO - Start polling
+2026-02-13 22:06:25,269 - aiogram.dispatcher - INFO - Run polling for bot @FormatRobot id=8558739026 - 'Format Factory'
+2026-02-13 22:06:44,138 - aiogram.event - INFO - Update id=332073909 is handled. Duration 1023 ms by bot id=8558739026
+2026-02-13 22:06:46,571 - aiogram.event - INFO - Update id=332073910 is handled. Duration 528 ms by bot id=8558739026
+2026-02-13 22:06:52,001 - aiogram.event - INFO - Update id=332073911 is handled. Duration 645 ms by bot id=8558739026
+2026-02-13 22:07:03,036 - aiogram.event - INFO - Update id=332073912 is handled. Duration 305 ms by bot id=8558739026
+2026-02-13 22:07:11,604 - aiogram.event - INFO - Update id=332073913 is handled. Duration 5154 ms by bot id=8558739026
+2026-02-13 22:07:21,713 - aiogram.event - INFO - Update id=332073914 is handled. Duration 243 ms by bot id=8558739026
+2026-02-13 22:07:28,921 - aiogram.event - INFO - Update id=332073915 is handled. Duration 2677 ms by bot id=8558739026
+2026-02-13 22:07:55,379 - aiogram.event - INFO - Update id=332073916 is handled. Duration 816 ms by bot id=8558739026
+2026-02-13 22:08:05,939 - aiogram.event - INFO - Update id=332073917 is handled. Duration 7978 ms by bot id=8558739026
+2026-02-13 22:08:37,105 - aiogram.event - INFO - Update id=332073918 is handled. Duration 681 ms by bot id=8558739026
+2026-02-13 22:08:48,581 - aiogram.event - INFO - Update id=332073919 is handled. Duration 7701 ms by bot id=8558739026
+2026-02-13 22:11:26,767 - aiogram.event - INFO - Update id=332073920 is handled. Duration 1582 ms by bot id=8558739026
+2026-02-13 22:12:09,461 - aiogram.event - INFO - Update id=332073922 is handled. Duration 868 ms by bot id=8558739026
+2026-02-13 22:12:15,243 - aiogram.event - INFO - Update id=332073921 is not handled. Duration 45686 ms by bot id=8558739026
+2026-02-13 22:12:15,244 - aiogram.event - ERROR - Cause exception while process update id=332073921 by bot id=8558739026
+TelegramBadRequest: Telegram server says - Bad Request: query is too old and response timeout expired or query ID is invalid
+Traceback (most recent call last):
+  File "C:\Users\Мелиев Бурхон\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 309, in _process_update
+    response = await self.feed_update(bot, update, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Мелиев Бурхон\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 158, in feed_update
+    response = await self.update.wrap_outer_middleware(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\Мелиев Бурхон\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiogram\dispatcher\middlewares\error.py", line 25, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Мелиев Бурхон\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiogram\dispatcher\middlewares\user_context.py", line 56, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Мелиев Бурхон\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiogram\fsm\middleware.py", line 42, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Мелиев Бурхон\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 121, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Мелиев Бурхон\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 43, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\Мелиев Бурхон\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 276, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Мелиев Бурхон\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiogram\dispatcher\router.py", line 146, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Мелиев Бурхон\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiogram\dispatcher\router.py", line 141, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        observer=observer, update_type=update_type, event=telegram_event, **data
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Мелиев Бурхон\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiogram\dispatcher\router.py", line 174, in _propagate_event
+    response = await router.propagate_event(update_type=update_type, event=event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Мелиев Бурхон\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiogram\dispatcher\router.py", line 146, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Мелиев Бурхон\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiogram\dispatcher\router.py", line 141, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        observer=observer, update_type=update_type, event=telegram_event, **data
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Мелиев Бурхон\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiogram\dispatcher\router.py", line 166, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Мелиев Бурхон\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 121, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Мелиев Бурхон\Desktop\Новая папка\media_converter_bot\app\middlewares\auth.py", line 46, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Мелиев Бурхон\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 43, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\Мелиев Бурхон\Desktop\Новая папка\media_converter_bot\app\handlers\media.py", line 297, in process_compress
+    await callback.answer()
+  File "C:\Users\Мелиев Бурхон\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiogram\methods\base.py", line 84, in emit
+    return await bot(self)
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\Мелиев Бурхон\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiogram\client\bot.py", line 488, in __call__
+    return await self.session(self, method, timeout=request_timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Мелиев Бурхон\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiogram\client\session\base.py", line 254, in __call__
+    return cast(TelegramType, await middleware(bot, method))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Мелиев Бурхон\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiogram\client\session\aiohttp.py", line 189, in make_request
+    response = self.check_response(
+        bot=bot, method=method, status_code=resp.status, content=raw_result
+    )
+  File "C:\Users\Мелиев Бурхон\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiogram\client\session\base.py", line 120, in check_response
+    raise TelegramBadRequest(method=method, message=description)
+aiogram.exceptions.TelegramBadRequest: Telegram server says - Bad Request: query is too old and response timeout expired or query ID is invalid
+2026-02-13 22:12:26,894 - aiogram.event - INFO - Update id=332073923 is handled. Duration 283 ms by bot id=8558739026
+2026-02-13 22:12:32,866 - aiogram.event - INFO - Update id=332073924 is handled. Duration 2749 ms by bot id=8558739026
+2026-02-13 22:15:41,334 - aiogram.event - INFO - Update id=332073925 is handled. Duration 538 ms by bot id=8558739026
+2026-02-13 22:15:47,561 - aiogram.event - INFO - Update id=332073926 is handled. Duration 910 ms by bot id=8558739026
+2026-02-13 22:15:52,712 - aiogram.event - INFO - Update id=332073927 is handled. Duration 533 ms by bot id=8558739026
+2026-02-13 22:15:56,855 - aiogram.event - INFO - Update id=332073928 is handled. Duration 480 ms by bot id=8558739026
+2026-02-13 22:15:59,412 - aiogram.event - INFO - Update id=332073929 is handled. Duration 402 ms by bot id=8558739026
+2026-02-13 22:16:01,903 - aiogram.event - INFO - Update id=332073930 is handled. Duration 405 ms by bot id=8558739026
+2026-02-13 22:16:06,235 - aiogram.event - INFO - Update id=332073931 is handled. Duration 922 ms by bot id=8558739026
+2026-02-13 22:16:14,191 - aiogram.event - INFO - Update id=332073932 is handled. Duration 1176 ms by bot id=8558739026
+2026-02-13 22:16:34,972 - aiogram.event - INFO - Update id=332073933 is handled. Duration 5213 ms by bot id=8558739026
+2026-02-13 22:16:43,966 - aiogram.event - INFO - Update id=332073934 is handled. Duration 1064 ms by bot id=8558739026
+2026-02-13 22:16:45,880 - aiogram.event - INFO - Update id=332073935 is handled. Duration 461 ms by bot id=8558739026
+2026-02-13 22:16:52,193 - aiogram.event - INFO - Update id=332073936 is handled. Duration 518 ms by bot id=8558739026
+2026-02-13 22:16:57,374 - aiogram.event - INFO - Update id=332073937 is handled. Duration 479 ms by bot id=8558739026
+2026-02-13 22:17:11,798 - aiogram.event - INFO - Update id=332073938 is handled. Duration 497 ms by bot id=8558739026
+2026-02-13 22:18:30,301 - aiogram.event - INFO - Update id=332073939 is handled. Duration 972 ms by bot id=8558739026
+2026-02-13 22:18:32,560 - aiogram.event - INFO - Update id=332073940 is handled. Duration 638 ms by bot id=8558739026
+2026-02-13 22:18:38,651 - aiogram.event - INFO - Update id=332073941 is handled. Duration 339 ms by bot id=8558739026
+2026-02-13 22:18:51,889 - aiogram.event - INFO - Update id=332073942 is handled. Duration 305 ms by bot id=8558739026
+2026-02-13 22:18:59,662 - aiogram.event - INFO - Update id=332073943 is handled. Duration 2814 ms by bot id=8558739026
+2026-02-13 22:19:10,563 - aiogram.event - INFO - Update id=332073944 is handled. Duration 214 ms by bot id=8558739026
+2026-02-13 22:19:18,379 - aiogram.event - INFO - Update id=332073945 is handled. Duration 2221 ms by bot id=8558739026
+2026-02-14 21:35:16,466 - __main__ - INFO - Bot ishga tushdi!
+2026-02-14 21:35:16,498 - aiogram.dispatcher - INFO - Start polling
+2026-02-14 21:35:16,932 - aiogram.dispatcher - INFO - Polling stopped
+2026-02-14 21:36:31,350 - __main__ - INFO - Bot ishga tushdi!
+2026-02-14 21:36:31,351 - aiogram.dispatcher - INFO - Start polling
+2026-02-14 21:36:32,584 - aiogram.dispatcher - INFO - Run polling for bot @FormatRobot id=8558739026 - 'Format Factory'
+2026-02-14 21:36:34,105 - aiogram.event - INFO - Update id=332073958 is handled. Duration 832 ms by bot id=8558739026
+2026-02-14 21:36:34,533 - aiogram.event - INFO - Update id=332073954 is handled. Duration 1263 ms by bot id=8558739026
+2026-02-14 21:36:34,630 - aiogram.event - INFO - Update id=332073956 is handled. Duration 1359 ms by bot id=8558739026
+2026-02-14 21:36:34,634 - aiogram.event - INFO - Update id=332073960 is handled. Duration 1359 ms by bot id=8558739026
+2026-02-14 21:36:34,647 - aiogram.event - INFO - Update id=332073957 is handled. Duration 1374 ms by bot id=8558739026
+2026-02-14 21:36:34,679 - aiogram.event - INFO - Update id=332073959 is handled. Duration 1405 ms by bot id=8558739026
+2026-02-14 21:36:49,253 - aiogram.event - INFO - Update id=332073961 is handled. Duration 659 ms by bot id=8558739026
+2026-02-14 21:37:15,135 - aiogram.event - INFO - Update id=332073962 is handled. Duration 1032 ms by bot id=8558739026
+2026-02-14 21:37:28,803 - aiogram.event - INFO - Update id=332073963 is handled. Duration 1133 ms by bot id=8558739026
+2026-02-14 21:37:41,670 - aiogram.event - INFO - Update id=332073964 is handled. Duration 429 ms by bot id=8558739026
+2026-02-14 21:38:15,488 - aiogram.event - INFO - Update id=332073965 is not handled. Duration 30202 ms by bot id=8558739026
+2026-02-14 21:38:15,489 - aiogram.event - ERROR - Cause exception while process update id=332073965 by bot id=8558739026
+TelegramBadRequest: Telegram server says - Bad Request: query is too old and response timeout expired or query ID is invalid
+Traceback (most recent call last):
+  File "C:\Users\Мелиев Бурхон\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 309, in _process_update
+    response = await self.feed_update(bot, update, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Мелиев Бурхон\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 158, in feed_update
+    response = await self.update.wrap_outer_middleware(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\Мелиев Бурхон\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiogram\dispatcher\middlewares\error.py", line 25, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Мелиев Бурхон\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiogram\dispatcher\middlewares\user_context.py", line 56, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Мелиев Бурхон\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiogram\fsm\middleware.py", line 42, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Мелиев Бурхон\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 121, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Мелиев Бурхон\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 43, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\Мелиев Бурхон\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 276, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Мелиев Бурхон\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiogram\dispatcher\router.py", line 146, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Мелиев Бурхон\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiogram\dispatcher\router.py", line 141, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        observer=observer, update_type=update_type, event=telegram_event, **data
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Мелиев Бурхон\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiogram\dispatcher\router.py", line 174, in _propagate_event
+    response = await router.propagate_event(update_type=update_type, event=event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Мелиев Бурхон\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiogram\dispatcher\router.py", line 146, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Мелиев Бурхон\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiogram\dispatcher\router.py", line 141, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        observer=observer, update_type=update_type, event=telegram_event, **data
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Мелиев Бурхон\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiogram\dispatcher\router.py", line 166, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Мелиев Бурхон\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 121, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Мелиев Бурхон\Desktop\Format Robot\media_converter_bot\app\middlewares\auth.py", line 46, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Мелиев Бурхон\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 43, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\Мелиев Бурхон\Desktop\Format Robot\media_converter_bot\app\handlers\media.py", line 205, in process_convert
+    await callback.answer()
+  File "C:\Users\Мелиев Бурхон\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiogram\methods\base.py", line 84, in emit
+    return await bot(self)
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\Мелиев Бурхон\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiogram\client\bot.py", line 488, in __call__
+    return await self.session(self, method, timeout=request_timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Мелиев Бурхон\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiogram\client\session\base.py", line 254, in __call__
+    return cast(TelegramType, await middleware(bot, method))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Мелиев Бурхон\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiogram\client\session\aiohttp.py", line 189, in make_request
+    response = self.check_response(
+        bot=bot, method=method, status_code=resp.status, content=raw_result
+    )
+  File "C:\Users\Мелиев Бурхон\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiogram\client\session\base.py", line 120, in check_response
+    raise TelegramBadRequest(method=method, message=description)
+aiogram.exceptions.TelegramBadRequest: Telegram server says - Bad Request: query is too old and response timeout expired or query ID is invalid
+2026-02-14 21:46:41,921 - aiogram.event - INFO - Update id=332073966 is handled. Duration 2342 ms by bot id=8558739026
+2026-02-14 21:46:52,682 - aiogram.event - INFO - Update id=332073967 is handled. Duration 1472 ms by bot id=8558739026
+2026-02-14 21:49:15,665 - __main__ - INFO - Bot ishga tushdi!
+2026-02-14 21:49:15,688 - aiogram.dispatcher - INFO - Start polling
+2026-02-14 21:49:18,642 - aiogram.dispatcher - INFO - Run polling for bot @FormatRobot id=8558739026 - 'Format Factory'
+2026-02-14 21:49:20,103 - aiogram.event - INFO - Update id=332073969 is handled. Duration 770 ms by bot id=8558739026
+2026-02-14 21:49:20,106 - aiogram.event - INFO - Update id=332073968 is handled. Duration 788 ms by bot id=8558739026
+2026-02-14 21:49:57,562 - aiogram.event - INFO - Update id=332073970 is handled. Duration 721 ms by bot id=8558739026
+2026-02-14 21:50:09,221 - aiogram.event - INFO - Update id=332073971 is handled. Duration 418 ms by bot id=8558739026
+2026-02-14 21:50:29,912 - aiogram.event - INFO - Update id=332073972 is handled. Duration 1169 ms by bot id=8558739026
+2026-02-14 21:51:59,206 - aiogram.event - INFO - Update id=332073973 is handled. Duration 2096 ms by bot id=8558739026
+2026-02-14 21:52:02,646 - aiogram.event - INFO - Update id=332073974 is handled. Duration 213 ms by bot id=8558739026
+2026-02-14 21:53:50,538 - aiogram.event - INFO - Update id=332073975 is handled. Duration 929 ms by bot id=8558739026
+2026-02-14 22:23:11,784 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientOSError: [WinError 121] Превышен таймаут семафора
+2026-02-14 22:23:11,992 - aiogram.dispatcher - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8558739026)
+2026-02-14 22:23:39,267 - aiogram.dispatcher - INFO - Connection established (tryings = 1, bot id = 8558739026)
+2026-02-14 22:42:32,748 - aiogram.event - INFO - Update id=332073976 is handled. Duration 1959 ms by bot id=8558739026
+2026-02-14 22:42:33,209 - aiogram.event - INFO - Update id=332073977 is handled. Duration 269 ms by bot id=8558739026
+2026-02-15 11:45:33,420 - __main__ - INFO - Bot ishga tushdi!
+2026-02-15 11:45:33,446 - aiogram.dispatcher - INFO - Start polling
+2026-02-15 11:45:34,649 - aiogram.dispatcher - INFO - Run polling for bot @FormatRobot id=8558739026 - 'Format Factory'
+2026-02-15 11:45:35,833 - aiogram.event - INFO - Update id=332073986 is handled. Duration 864 ms by bot id=8558739026
+2026-02-15 11:45:35,842 - aiogram.event - INFO - Update id=332073982 is handled. Duration 878 ms by bot id=8558739026
+2026-02-15 11:45:35,846 - aiogram.event - INFO - Update id=332073984 is handled. Duration 881 ms by bot id=8558739026
+2026-02-15 11:45:35,861 - aiogram.event - INFO - Update id=332073983 is handled. Duration 896 ms by bot id=8558739026
+2026-02-15 11:45:35,888 - aiogram.event - INFO - Update id=332073987 is handled. Duration 917 ms by bot id=8558739026
+2026-02-15 11:45:35,896 - aiogram.event - INFO - Update id=332073992 is handled. Duration 918 ms by bot id=8558739026
+2026-02-15 11:45:35,918 - aiogram.event - INFO - Update id=332073979 is handled. Duration 958 ms by bot id=8558739026
+2026-02-15 11:45:35,938 - aiogram.event - INFO - Update id=332073991 is handled. Duration 963 ms by bot id=8558739026
+2026-02-15 11:45:35,965 - aiogram.event - INFO - Update id=332073980 is handled. Duration 1003 ms by bot id=8558739026
+2026-02-15 11:45:35,977 - aiogram.event - INFO - Update id=332073981 is handled. Duration 1014 ms by bot id=8558739026
+2026-02-15 11:45:36,003 - aiogram.event - INFO - Update id=332073994 is handled. Duration 1024 ms by bot id=8558739026
+2026-02-15 11:45:36,023 - aiogram.event - INFO - Update id=332073988 is handled. Duration 1051 ms by bot id=8558739026
+2026-02-15 11:45:36,048 - aiogram.event - INFO - Update id=332073993 is handled. Duration 1069 ms by bot id=8558739026
+2026-02-15 11:45:36,071 - aiogram.event - INFO - Update id=332073978 is handled. Duration 1112 ms by bot id=8558739026
+2026-02-15 11:45:36,092 - aiogram.event - INFO - Update id=332073985 is handled. Duration 1126 ms by bot id=8558739026
+2026-02-15 11:45:36,108 - aiogram.event - INFO - Update id=332073989 is handled. Duration 1135 ms by bot id=8558739026
+2026-02-15 11:45:36,154 - aiogram.event - INFO - Update id=332073995 is handled. Duration 1174 ms by bot id=8558739026
+2026-02-15 11:45:36,176 - aiogram.event - INFO - Update id=332073990 is handled. Duration 1201 ms by bot id=8558739026
+2026-02-15 11:47:02,903 - aiogram.event - INFO - Update id=332073996 is handled. Duration 1433 ms by bot id=8558739026
+2026-02-15 11:47:05,926 - aiogram.event - INFO - Update id=332073997 is handled. Duration 815 ms by bot id=8558739026
